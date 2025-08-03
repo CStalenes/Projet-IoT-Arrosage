@@ -1,0 +1,149 @@
+# ================================
+# 🔒 FICHIERS SENSIBLES - CRITIQUE
+# ================================
+.env
+.env.*
+config.ini
+secrets.json
+credentials.json
+
+# ================================
+# 🐍 PYTHON
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
+ENV/
+
+# ================================
+# 📊 STREAMLIT (Dashboard)
+# ================================
+.streamlit/
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ================================
+# 🗄️ BASE DE DONNÉES
+# ================================
+# Bases de données locales
+*.db
+*.sqlite*
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Dumps et backups MySQL
+*.sql
+dump_*.sql
+backup_*.sql
+export_*.sql
+iot_sensors_backup.sql
+
+# ================================
+# 📋 LOGS & DONNÉES TEMPORAIRES
+# ================================
+# Logs généraux
+*.log
+logs/
+*.tmp
+*.temp
+*.pid
+
+# Logs spécifiques au projet IoT
+mqtt_server.log
+dashboard.log
+sensor_data_*.log
+arrosage_*.log
+
+# ================================
+# 🔧 IDE & ÉDITEURS
+# ================================
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# ================================
+# 💻 SYSTÈME D'EXPLOITATION
+# ================================
+# Windows
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+
+# Linux
+.directory
+.Trash-*
+
+# ================================
+# 🌐 SPÉCIFIQUE PROJET IoT
+# ================================
+# Configuration capteurs locaux
+sensor_config_local.json
+capteur_*.json
+device_config_*.ini
+
+# Données et logs MQTT
+mqtt_logs/
+sensor_logs/
+mqtt_debug.log
+mqtt_error.log
+
+# Données de test et calibration
+test_sensor_data/
+calibration_*.json
+sensor_calibration/
+*.cal
+
+# Exports et rapports générés
+exports/
+reports/
+sensor_export_*.csv
+dashboard_export_*.pdf
+
+# Certificats et authentification MQTT
+mqtt_certs/
+certificates/
+*.pem
+*.key
+*.crt
+ca.crt
+client.crt
+client.key
+
+# Données temporaires du dashboard
+streamlit_cache/
+plotly_cache/
+dashboard_temp/
+
+# Backups automatiques des scripts
+*_backup.py
+mqtt_server_*.py.bak
+dashbord_*.py.bak
+
+# ================================
+# 📦 DÉPENDANCES & BUILD
+# ================================
+node_modules/
+*.egg
+.eggs/
+pip-log.txt
